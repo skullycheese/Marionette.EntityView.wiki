@@ -26,6 +26,21 @@ Passing in track as `true` will manage backbone collections using the Backbone.C
 Type `String`
 The route is used for both the channel name of the EntityService object and identifying which base route should be triggered when responding to user actions.
 
-**listView**
+**listView**  
+Type `EntityListView`  
+This is a type definition that extends EntityListView and will override the collection view being used for this service.
 
+**formView**  
+Type `EntityFormView`  
+This is a type definition that extends EntityFormView and will override the view used to generated the form for this service.
+
+**model**
+Type `EntityModel`  
+This is the type definition that extends EntityModel and will be used as the backbone model for this service.
+
+**collection**  
+Type `EntityCollection`  
+This is a collection that is used to manage this set of entities 
+
+****
 
