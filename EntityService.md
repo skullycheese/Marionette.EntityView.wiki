@@ -73,17 +73,20 @@ This method is pretty self explanatory, there are button classes used for the fo
 **getNewModel**  
 When first passing your model into a form view there may be some properties you want to set based on query parameters or session. That is where the getNewModel method comes in. Here is an example:  
 
-`getNewModel: function () {  `  
-            `var entity = new this.model();  `  
-            `entity.set({locationId: App.locationId});  `  
-            `return entity;  `  
-        `}`
+```
+ getNewModel: function () {    
+            var entity = new this.model();  
+            entity.set({locationId: App.locationId});  
+            return entity;   
+        }
+```
 
 Now this model will be passed into your EntityFormView when you hit the create route.
 
 **getFormOptions**  
 There may be some options you want to pass into EntityFormView. By overriding the getFormOptions method you can return an object that gets merged with your form view and you will easily be able to access using the `this` keyword in the form view.
-
-`getFormOptions: function () {`  
-            `return {test: 'This is a test!'};`  
-        `}`
+```
+        getFormOptions: function () {  
+            return {test: 'This is a test!'};  
+        }
+```
