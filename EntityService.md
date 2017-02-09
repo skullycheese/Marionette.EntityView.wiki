@@ -104,7 +104,7 @@ When you want to edit a particular entity for a service you would call the edit 
 When you want to delete a particular entity you would call the delete method on that service. Simply pass in the id of the entity and it will be removed from the collection as well as deleted on the server.
 
 **textSearch**  
-By default there is a search box on every EntityLayoutView. That search box makes use of the textSearch method on the EntityService. If you pass in the text and the field you want to sort by, it will make a call to the server with a data object composed of conditions see [EntityCollection](https://github.com/ssinno28/Marionette.EntityView/wiki/EntityCollection) and then filter your list view with those results.
+By default there is a search box on every EntityLayoutView. That search box makes use of the textSearch method on the EntityService. If you pass in the text and the field you want to sort by, it will make a call to the server with a data object composed of conditions (see [EntityCollection](https://github.com/ssinno28/Marionette.EntityView/wiki/EntityCollection)) and then filter your list view with those results.
 
 **getAll**  
 The getAll method just does that, it gets all of the entities of this type to populate the EntityListView in the entityRegion. The getAll method takes a page number and a Boolean flag indicating if the collection should bypass the cache and always go to the server. **Please note, you have to make sure the EntityLayoutView is rendered before calling getAll!**
