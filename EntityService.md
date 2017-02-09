@@ -90,3 +90,24 @@ There may be some options you want to pass into EntityFormView. By overriding th
             return {test: 'This is a test!'};  
         }
 ```
+## Entity Operations
+
+There are a set of operations set up through the EntityService by default that allow you to get up and running with specific views:
+
+**create**
+When the create method is called, a new model is created (using the getNewModel method) and the entityRegion in the EntityLayoutView is replaced with the custom EntityFormView set up for this service.
+
+**edit**
+When you want to edit a particular entity for a service you would call the edit method on that service and pass in the id. The entityRegion is then replaced with the EntityFormView set up for this service.
+
+**delete**
+When you want to delete a particular entity you would call the delete method on that service. Simply pass in the id of the entity and it will be removed from the collection as well as deleted on the server.
+
+**textSearch**
+By default there is a search box on every EntityLayoutView. That search box makes use of the textSearch method on the EntityService. If you pass in the text and the field you want to sort by, it will make a call to the server with a data object composed of conditions see [https://github.com/ssinno28/Marionette.EntityView/wiki/EntityCollection](EntityCollection) and then filter your list view with those results.
+
+**getAll**
+The getAll method just does that, it gets all of the entities of this type to populate the EntityListView in the entityRegion. The getAll method takes a page number and a Boolean flag indicating if the collection should bypass the cache and always go to the server. **Please note, you have to make sure the EntityLayoutView is rendered before calling getAll!**
+
+**getType**
+getType should be called when first rendering the EntityLayoutView. There are two parameters, the first being a mandatory page number and the second is a flag indicating whether or not it should bypass the cache. If the EntityLayoutView is already rendered, it will skip rendering it and call the getAll method.
