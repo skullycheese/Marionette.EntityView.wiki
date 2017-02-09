@@ -17,7 +17,7 @@ Type `Boolean` default `false`
 If this flag is passed in as true, then the service will make use of backbone routing to respond to different user actions, otherwise, there is no routing involved and actions performed will automatically happen without changing the hash. This is especially useful when you want to nest multiple EntityLayoutViews within each other. 
 
 **track** optional  
-Type `Boolean` default `false`
+Type `Boolean` default `false`  
 Passing in track as `true` will manage backbone collections using the Backbone.CollectionSubset plugin. Since most requests are cached this helps to make sure the collections stay up to date when models are added or removed. If this is false it returns a regular Backbone.Collection object. The main difference here is that changes to the same entity type on other parts of the app will not be persisted to the collection if track is false.
 
 **route**  
