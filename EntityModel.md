@@ -10,3 +10,5 @@ var EntityModel;
     });
 })(jQuery, _, Backbone);
 ```
+
+Although there isn't much functionality implemented in the EntityModel, it is still important to extend your Model with it for future updates.
