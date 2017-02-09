@@ -18,7 +18,7 @@ If this flag is passed in as true, then the service will make use of backbone ro
 
 **track** optional  
 Type `Boolean` default `false`  
-Passing in track as `true` will manage backbone collections using the Backbone.CollectionSubset plugin. Since most requests are cached this helps to make sure the collections stay up to date when models are added or removed. If this is false it returns a regular Backbone.Collection object. The main difference here is that changes to the same entity type on other parts of the app will not be persisted to the collection if track is false.
+Passing in track as `true` will manage backbone collections using the Backbone.CollectionSubset plugin. Since most requests are cached this helps to make sure the collections stay up to date when models are added or removed across the app. If this is false it returns a regular Backbone.Collection object. The main difference here is that changes to the same entity type in other parts of the app will not be persisted to the collection if track is false. For more information on how Backbone.CollectionSubset works, take a look at the plugin [here](https://github.com/anthonyshort/backbone.collectionsubset).
 
 **route**  
 Type `String`  
