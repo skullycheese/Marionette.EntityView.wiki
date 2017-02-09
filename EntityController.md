@@ -1,4 +1,4 @@
-The EntityController is pretty straightforward, it just acts as a proxy between the service and the router. All of the service methods are called using the Backbone.Radio from each controller method the gets hit when the hash changes. 
+The EntityController is pretty straightforward, it just acts as a proxy between the service and the router. There is a controller route for each EntityOperation on the EntityService class, and the operations are triggered using the channel setup for that service.
 
 One method you will definitely find yourself overriding a lot is the `getEntityService` method on the EntityController. Lets take a look at a simple example of what it is like to create your own EntityController:
 
