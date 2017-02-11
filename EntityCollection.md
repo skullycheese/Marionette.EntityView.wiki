@@ -50,7 +50,22 @@ One other thing you may have noticed is the conditions array. This is used to se
 Parameters: N/A  
 This does exactly what it sounds like, gets the base URL for all collection IO bound calls. If the App.API_URL property is defined then it uses that, otherwise it returns an empty string. Alternatively you can override this method if your collection needs a specific base URL.
 
-**setModelAttributes**
+**getUrl**  
+Parameters: data, appendPath  
+The getUrl method comes in handy if you don't want to POST your data in the body of the request. The first object is the data object with all the key value pairs you want to send to the server. Here is an example of how it will construct the url:
+
+```
+var data = {
+locationId: 10
+};
+
+var url = collection.getUrl(data, true)
+//This will return /api/locations/locationId/10 and if there is a baseUrl set then it will return http://example.com/api/locations/locationId/10
+```
+
+Instead of appending it as query strings it places the parameters right in the URL. If neither parameters are passed in it just gets the URL of the collection (ex. /api/locations or http://example.com/api/locations if a baseUrl is set).
+
+**setModelAttributes**  
 Parameters: model, data  
 This method gets called before a model is added to the collection. The model is passed in along with the data object that was used in the query or fetch call. This is here to allow the developer to set attributes on a model that may not be on it when it comes back from the server.
 
@@ -58,3 +73,16 @@ This method gets called before a model is added to the collection. The model is 
 Parameters: N/A  
 If you want to pass any custom headers when making a request to retrieve your models you can override this method and return an object literal with the key value pairs of your headers.
 
+**getFilters**  
+Parameters: N/A  
+The filters are set up on an object called Marionette.EntityFilters. The getFilters method is set up in case you would like to extend the Marionette.EntityFilters object and overwrite or create your own filters.
+
+## Operations
+
+**getById**  
+Parameters: id, async  
+Normally with backbone when you want to get a model from a collection you would simply use the collection.get(id) method. The problem with that is, if the model hasn't been populated into the collection yet then it will come back as null. The getById method was put in place to first check if the model is already in the collection, and if it isn't it will do an async call to fetch it from the server and add it to the collection instead. If you want to make the call synchronous then you can pass in false as the second parameter.
+
+**deleteByIds**  
+Parameters: ids  
+If you want to delete multiple models at once and persist that to the server then you can use this method. You simply need to pass an array of ids to this method and it will construct a URL (ex. /ids/1,3,4,10) with a method type of DELETE. Refer to the getUrl method if you want to know how URLs are constructed.
