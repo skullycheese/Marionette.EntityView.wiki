@@ -65,7 +65,7 @@ var url = collection.getUrl(data, true)
 
 Instead of appending it as query strings it places the parameters right in the URL. If neither parameters are passed in it just gets the URL of the collection (ex. /api/locations or http://example.com/api/locations if a baseUrl is set).
 
-**setModelAttributes**  
+**setAttributes**  
 Parameters: model, data  
 This method gets called before a model is added to the collection. The model is passed in along with the data object that was used in the query or fetch call. This is here to allow the developer to set attributes on a model that may not be on it when it comes back from the server.
 
