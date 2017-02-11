@@ -43,3 +43,18 @@ One other thing you may have noticed is the conditions array. This is used to se
   * If you want to get all of the models that do not have a value in an array
 * textsearch
   * This is used for full text search that is done on the server with a tool like lucene or solr. Lunr is a library that is used on the front end to filter based on the search.
+
+## Methods
+
+**baseUrl**  
+Parameters: N/A  
+This does exactly what it sounds like, gets the base URL for all collection IO bound calls. If the App.API_URL property is defined then it uses that, otherwise it returns an empty string. Alternatively you can override this method if your collection needs a specific base URL.
+
+**setModelAttributes**
+Parameters: model, data  
+This method gets called before a model is added to the collection. The model is passed in along with the data object that was used in the query or fetch call. This is here to allow the developer to set attributes on a model that may not be on it when it comes back from the server.
+
+**getHeaders**  
+Parameters: N/A  
+If you want to pass any custom headers when making a request to retrieve your models you can override this method and return an object literal with the key value pairs of your headers.
+
