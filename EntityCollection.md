@@ -86,3 +86,21 @@ Normally with backbone when you want to get a model from a collection you would 
 **deleteByIds**  
 Parameters: ids  
 If you want to delete multiple models at once and persist that to the server then you can use this method. You simply need to pass an array of ids to this method and it will construct a URL (ex. /ids/1,3,4,10) with a method type of DELETE. Refer to the getUrl method if you want to know how URLs are constructed.
+
+**fetch**  
+Parameters: track, data  
+The fetch method works in a very similar fashion to the query method, except instead of sending the data in the body of the request it will append it to the URL. It uses the getUrl method to construct the URL. If you add a params property to the data object then it will append those values using query parameters. Here is an example:  
+
+```
+var data = {
+     locationId: 10
+     params: {page: 1, pageSize: 10}
+    };
+
+App.Extensions.fetch(true, data)
+                .done(function (entities, key) {
+                    //show view in region here
+                });
+
+//If the collection url is /api/locations then this will return /api/locations/locationId/10 and if there is a baseUrl set then it will return http://example.com/api/locations/locationId/10?page=1&pageSize=10
+```
