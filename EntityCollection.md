@@ -60,7 +60,7 @@ locationId: 10
 };
 
 var url = collection.getUrl(data, true)
-//This will return /api/locations/locationId/10 and if there is a baseUrl set then it will return http://example.com/api/locations/locationId/10
+//If the collection url is /api/locations then this will return /api/locations/locationId/10 and if there is a baseUrl set then it will return http://example.com/api/locations/locationId/10
 ```
 
 Instead of appending it as query strings it places the parameters right in the URL. If neither parameters are passed in it just gets the URL of the collection (ex. /api/locations or http://example.com/api/locations if a baseUrl is set).
