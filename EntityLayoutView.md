@@ -1,4 +1,4 @@
-The EntityLayoutView is the parent view in which all child views are nested.
+The EntityLayoutView is the parent view in which all child views are nested. When creating a service for your entity type you would generally want to create your own EntityLayoutView by extending the base definition.
 
 ## Regions
 
