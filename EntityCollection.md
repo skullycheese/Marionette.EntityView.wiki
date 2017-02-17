@@ -1,4 +1,7 @@
-What the EntityCollection provides is seamless persistence of all of your models across the app. There are two important things to note when talking about the EntityCollection and the first is the query method. A simple example of using the query method would look like this:
+What the EntityCollection provides is seamless persistence of all of your models across the app. There are two important things to note when talking about the EntityCollection and the first is the query method. 
+
+### Query method  
+A simple example of using the query method would look like this:
 
 ```
             var data = {
@@ -108,3 +111,6 @@ App.Extensions.fetch(true, data)
 
 //If the collection url is /api/locations then this will return /api/locations/locationId/10 and if there is a baseUrl set then it will return http://example.com/api/locations/locationId/10?page=1&pageSize=10
 ```
+
+**query**  
+See [above](#query-method)
