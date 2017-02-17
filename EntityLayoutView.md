@@ -12,11 +12,11 @@ The pagerRegion is in place for the PagerBehavior.
 **_channel**  
 The channel is a Backbone.Radio.Channel with the name that is consistent as the route used for the service.
 
-**_allowableOperations**  
+**allowableOperations**  
 allowableOperations is an array with the names of the operations the user is allowed to perform.
 
-**_route**  
-The route used by the service
+**route**  
+The route used by the service and controller
 
 **_timeoutUtil**  
 This is used for deferring an operation from user input.  
