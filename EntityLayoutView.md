@@ -24,7 +24,7 @@ This is used for deferring an operation from user input.
  var $target = $(e.target),
                 name = $target.val();
 
-            this.timeoutUtil.suspendOperation(400, _.bind(function () {
+            this._timeoutUtil.suspendOperation(400, _.bind(function () {
                 if (name.length === 0) {
                     this.getChannel().trigger('getAll', 1);
                     return;
