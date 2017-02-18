@@ -80,9 +80,9 @@ If you want to pass any custom headers when making a request to retrieve your mo
 Parameters: N/A  
 The filters are set up on an object called Marionette.EntityFilters. The getFilters method is set up in case you would like to extend the Marionette.EntityFilters object and overwrite or create your own filters.
 
-**addModelsToCollection**  
+**addRange**  
 Parameters: models (object array), data  
-If you want to add an array of objects to your collection outside of the fetch and query methods then you can do that by passing in the array of objects to the addModelsToCollection method. The data parameter is optional and is used to set the url on the model when it is being added as well as to pass into the setAttributes method when that is called.
+If you want to add an array of objects to your collection outside of the fetch and query methods then you can do that by passing in the array of objects to the addRange method. The data parameter is optional and is used to set the URL on the model when it is being added as well as to pass into the setAttributes method when that is called.
 
 ## Operations
 
