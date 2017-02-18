@@ -25,4 +25,14 @@ This checks the user agent to see if the visit is from a mobile browser.
 **pageSize**  
 This is pretty straightforward, it is used for the pager when deciding how many entities to show per page.
 
+## Config Options
+
+I've set these up as config options to be read from a hidden input on the page since these will most likely be dictated by the server.
+
+**API_URL**  
+If need to set an absolute URL for CORS requests across the app, setting the API_URL property on the App object will automatically prefix all of your URLs with it.
+
+**DEBUG_MODE**  
+Setting this to true will disable logging and turn on Backbone.Radio debugging.
+
 
