@@ -7,3 +7,7 @@ The EntityRouter extends the Marionette.AppRouter to add a little bit more funct
 ```
 
 Its as simple as that! You now have a router that has routes corresponding to the edit, create, getAll and getType methods for any particular EntityController.
+
+## Adding More Routes
+
+It is recommended that you use the [Marionette.AppRouter.appRoute](http://marionettejs.com/docs/v2.4.4/marionette.approuter.html#add-routes-at-runtime) method in order to add more routes.
