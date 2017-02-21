@@ -8,6 +8,10 @@ The entityRegion is used for the EntityListView and EntityFormView to be rendere
 **pagerRegion**  
 The pagerRegion is in place for the PagerBehavior.
 
+## Behaviors
+
+There is only one behavior set for the EntityLayoutView and that is the PagerBehavior. If you would like to know more about how it works you can take a look at it [here](https://github.com/ssinno28/Marionette.EntityView/blob/master/behaviors/pager/PagerBehavior.js).
+
 ## Properties  
 **_channel**  
 The channel is a Backbone.Radio.Channel with the name that is consistent as the route used for the service.
@@ -33,3 +37,6 @@ This is used for deferring an operation from user input.
                 this.getChannel().trigger('textSearch', name, 'name');
             }, this));
 ```
+
+## Methods
+
