@@ -40,3 +40,18 @@ This is used for deferring an operation from user input.
 
 ## Methods
 
+**editClick**  
+Parameters: event  
+This method is in place to handle the event when someone wants to edit an entity. It checks if routing is enabled and redirects the user accordingly.
+
+**renderHeader**  
+Parameters: N/A  
+The renderHeader method uses the Marionette.Renderer service to take the object passed into the EntityService object and append it to the header of the EntityLayoutView. This gets called onDomRefresh.
+
+**filterByName**  
+Parameters: event  
+The filterByName method is triggered by an event when a user starts to type in the name input text box towards the top.
+
+**showListView**  
+Parameters: N/A  
+This will 
