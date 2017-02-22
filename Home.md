@@ -36,6 +36,6 @@ If need to set an absolute URL for CORS requests across the app, setting the API
 Setting this to true will disable logging and turn on Backbone.Radio debugging.
 
 **FILE_BROWSER_URL**  
-The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/simogeo/Filemanager).
+The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/simogeo/Filemanager)).
 
 
