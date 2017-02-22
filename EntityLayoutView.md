@@ -54,4 +54,13 @@ The filterByName method is triggered by an event when a user starts to type in t
 
 **showListView**  
 Parameters: N/A  
-This will 
+This will render the list view in the entityRegion for this EntityLayoutView. Override this if you are looking for any specific functionality when rendering the list view.
+
+**showMultiActions**  
+Parameters: event  
+The showMultiActions method gets triggered whenever a box is checked for a list view item. If the user has the ability to perform an action against multiple items it will show those actions below the list (Delete All, Publish All, ect..)
+
+**formViewActivated**  
+Parameters: N/A  
+This method gets triggered form the backbone radio channel on the onDomRefresh event of the EntityFormView.
+
