@@ -1,5 +1,24 @@
 The EntityFormView is based on another great open source Marionette plugin called [Marionette.FormView](https://github.com/viverae/marionette.formview). The main purpose of the EntityFormView is to expose a way to easily bind to field inputs as well as expose methods for using things like radio buttons, dropdowns, autocomplete ect..
 
+## Properties
+
+**original**  
+If the model is not a new one (using model.isNew()) then there is a copy of the model taken and placed into the original property as a plain javascript object.
+
+**_channel**  
+The channel is the same channel used by the EntityService.
+
+## Behaviors
+
+**MessageBehavior**  
+This behavior takes care of showing validation messages to the user. Here is an example of interacting with the behavior:
+
+```
+this.triggerMethod("ShowMessages", 'success', ['Item successfully created!']);
+```
+
+You can pass in success, error, or info as the message type and an array of messages you want to display.
+
 ## Methods  
 
 **getDropDownForRegion**  
@@ -33,3 +52,13 @@ Use this method when you want to provide custom headers when you are posting you
 **setModelDefaults**  
 Parameters: N/A  
 When the submit event is called we need to populate the model, that is exactly what this method does. It will retrieve all of the properties based on the data-field attributes and set each attribute on the model.
+
+**showWarningModal**  
+Parameters: message, eventName
+You have the ability to show a bootstrap modal by calling this method. Here is an example: 
+
+```
+this.showWarningModal('This is a test!!', 'testEvent');
+```
+
+By setting the eventName the user is presented with Yes and No buttons. If they click yes then the 'warning-modal:yes:testEvent' event is triggered. If they click no then the 'warning-modal:no:testEvent' event is triggered. If the eventName parameter is not set, then no buttons will show.
