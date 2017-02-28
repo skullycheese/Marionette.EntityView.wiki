@@ -19,3 +19,17 @@ Parameters: model, region, dataField
 
 **getCheckboxForRegion**  
 Parameters: model, region, dataField
+
+**getImagePickerForRegion**  
+Parameters: model, region, dataField  
+
+**getDateTimePickerForRegion**  
+Parameters: model, region, dataField, dateType
+
+**getHeaders**  
+Parameters: N/A  
+Use this method when you want to provide custom headers when you are posting your entity on create or update operations.
+
+**setModelDefaults**  
+Parameters: N/A  
+When the submit event is called we need to populate the model, that is exactly what this method does. It will retrieve all of the properties based on the data-field attributes and set each attribute on the model.
