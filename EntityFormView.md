@@ -64,5 +64,18 @@ this.showWarningModal('This is a test!!', 'testEvent');
 By setting the eventName the user is presented with Yes and No buttons. If they click yes then the 'warning-modal:yes:testEvent' event is triggered. If they click no then the 'warning-modal:no:testEvent' event is triggered. If the eventName parameter is not set, then no buttons will show.
 
 **onSubmitFail**  
-Parameters: errors
+Parameters: errors  
 This method gets triggered when the validation fails after a form is submitted. A list of errors are passed into the method in which you can use to present to the user however you want. Currently there is a default method set up, but this can be overridden to define custom behavior.
+
+**onSubmit**  
+Parameters: event  
+When submit is clicked the errors are cleared and the properties are set on the model before persisting the object to the backend. 
+
+**saveModel**  
+Parameters: N/A  
+This is pretty self explanatory, it calls the save method off of the Backbone.Model object. When the model is updated an event is called on the current channel ("Entity.Updated." + model.get('id')). If it is created then the "Entity.Created" event is called on the current channel.
+
+**getSubServiceRoute**  
+Parameters: name  
+This will get the route for a service that is being embedded into the form. It appends the sub-service route to the current route to prevent route name conflicts. 
+
