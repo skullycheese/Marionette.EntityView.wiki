@@ -48,6 +48,10 @@ This is the title that is shown at the top of the EntityLayoutView
 Type `Marionette.Region`  
 This is the region the service will use to show the EntityLayoutView 
 
+**filterField**  
+Type `String`  
+This is the name of the model property you want to filter on for the text search in the EntityLayoutView.
+
 ## Methods
 
 The beauty of backbone is that you can easily extend type definitions and override methods to suit your needs. In the EntityService there are a number of methods that are meant to be overridden to give the developer flexibility in dealing with the behavior of the app. Here are the ones to make note of:
