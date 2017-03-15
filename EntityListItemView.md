@@ -31,13 +31,9 @@ This will append a link in the dropdown menu for that particular list item and f
 
 ## TemplateContext
 
-**allowEdit**
-
-**allowDelete**
-
-**allowDeleteAll**  
-
-**allowPublishAll**
-
-**allowAddAll**
+1. allowEdit `bool`
+2. allowDelete `bool`
+3. allowDeleteAll `bool`
+4. allowPublishAll `bool`
+5. allowAddAll `bool`
 
