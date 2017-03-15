@@ -19,7 +19,9 @@ this.triggerMethod("ShowMessages", 'success', ['Item successfully created!']);
 
 You can pass in success, error, or info as the message type and an array of messages you want to display.
 
-## Methods  
+## Input Rendering
+
+Input rendering is one of the pieces of this framework that is pretty hands off (unless you decide to build your own input field). There is a view for each input type and the rendering of them is done in the EntityFormView. There are a set of methods set up to make this task easier:
 
 **getDropDownForRegion**  
 Parameters: collection, region, dataField, conditions  
@@ -44,6 +46,8 @@ Parameters: model, region, dataField
 
 **getDateTimePickerForRegion**  
 Parameters: model, region, dataField, dateType
+
+## Methods  
 
 **getHeaders**  
 Parameters: N/A  
@@ -79,3 +83,7 @@ This is pretty self explanatory, it calls the save method off of the Backbone.Mo
 Parameters: name  
 This will get the route for a service that is being embedded into the form. It appends the sub-service route to the current route to prevent route name conflicts. 
 
+## Template Context
+
+1. btnClass `String`
+2. isNew `bool`
