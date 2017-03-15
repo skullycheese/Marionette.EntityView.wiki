@@ -83,6 +83,14 @@ This is pretty self explanatory, it calls the save method off of the Backbone.Mo
 Parameters: name  
 This will get the route for a service that is being embedded into the form. It appends the sub-service route to the current route to prevent route name conflicts. 
 
+**getChannel**  
+Parameters: N/A  
+This will get the backbone.radio channel for the current form view.
+
+**resetForm**  
+Parameters: N/A  
+If the user wants to reset all changes made to the current entity you can call reset form (which simply rerenders the form).
+
 ## Template Context
 
 1. btnClass `String`
