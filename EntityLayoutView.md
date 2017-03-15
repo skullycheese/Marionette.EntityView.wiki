@@ -62,5 +62,14 @@ The showMultiActions method gets triggered whenever a box is checked for a list 
 
 **formViewActivated**  
 Parameters: N/A  
-This method gets triggered form the backbone radio channel on the onDomRefresh event of the EntityFormView.
+This method gets triggered form the backbone radio channel on the onDomRefresh event of the EntityFormView. 
 
+
+## Template Context
+
+1. showCreate `bool`
+2. allowDeleteAll `bool`
+3. allowPublishAll `bool`
+4. allowAddAll `bool`
+5. route `String`
+6. btnClass `String`
