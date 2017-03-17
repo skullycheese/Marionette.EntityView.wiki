@@ -6,4 +6,4 @@ Second is the ReusableTypeView, which adds extra functionality needed for checkb
 
 Third is the ReusableTypeListView which is what you want to use for any form field that needs to render a list (drop downs, chechboxes, radio buttons ect...)
 
-For the most part you may never need to create your own reusable type, since there are already so many set up.
+For the most part you may never need to create your own reusable type, since there are already so many set up. If you want to create your own reusable type, then it would be a good idea to take a look at how the current ones are set up [here](/ssinno28/Marionette.EntityView/tree/master/views/reusableTypes).
