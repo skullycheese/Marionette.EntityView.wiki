@@ -9,3 +9,4 @@
 7. [EntityModel](/ssinno28/Marionette.EntityView/wiki/EntityModel)
 8. [EntityRouter](/ssinno28/Marionette.EntityView/wiki/EntityRouter)
 9. [EntityService](/ssinno28/Marionette.EntityView/wiki/EntityService)
+10. [Reusable Type Views](/ssinno28/Marionette.EntityView/wiki/Reusable-Type-Views)
