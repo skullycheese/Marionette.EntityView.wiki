@@ -39,3 +39,50 @@ Setting this to true will disable logging and turn on Backbone.Radio debugging.
 The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/simogeo/Filemanager)).
 
 
+## Additional Setup
+
+If you plan on using the ImageFieldPicker you will want to include Filemanager in your project and add this script to the top of your html file:
+
+```
+    <script type="text/javascript">
+        // File Picker modification for FCK Editor v2.0 - www.fckeditor.net
+        // by: Pete Forde <pete@unspace.ca> @ Unspace Interactive
+        var urlobj = null;
+        function BrowseServer(obj) {
+            urlobj = obj;
+            OpenServerBrowser(
+                    '{Your File Manager Index File Path Here!!!!}',
+                    screen.width * 0.7,
+                    screen.height * 0.7);
+        }
+        function OpenServerBrowser(url, width, height) {
+            var iLeft = (screen.width - width) / 2;
+            var iTop = (screen.height - height) / 2;
+            var sOptions = "toolbar=no,status=no,resizable=yes,dependent=yes";
+            sOptions += ",width=" + width;
+            sOptions += ",height=" + height;
+            sOptions += ",left=" + iLeft;
+            sOptions += ",top=" + iTop;
+            var oWindow = window.open(url, "BrowseWindow", sOptions);
+        }
+        function FindByAttributeValue(attribute, value) {
+            var All = document.getElementsByTagName('*');
+            for (var i = 0; i < All.length; i++) {
+                if (All[i].getAttribute(attribute) == value) {
+                    return All[i];
+                }
+            }
+        }
+        function SetUrl(url, width, height, alt) {
+            var el = FindByAttributeValue('data-field', urlobj);
+            var imgEl = document.getElementById('uploadedImage' + urlobj);
+            if(url !== '' && url !== null && url !== undefined){
+                imgEl.setAttribute('src', url);
+                imgEl.parentElement.setAttribute('style', '');
+            } else{
+                imgEl.parentElement.setAttribute('style', 'display:none;');
+            }
+            oWindow = null;
+        }
+    </script>
+```
