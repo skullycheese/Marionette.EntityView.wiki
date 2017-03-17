@@ -44,6 +44,14 @@ This is used for deferring an operation from user input.
 Parameters: event  
 This method is in place to handle the event when someone wants to edit an entity. It checks if routing is enabled and redirects the user accordingly.
 
+**createClick**
+Parameters: event
+Either triggers the create event or changes the route if routing is enabled.
+
+**getAllClick**  
+Parameters: event
+Either triggers the get-all event or changes the route if routing is enabled.
+
 **renderHeader**  
 Parameters: N/A  
 The renderHeader method uses the Marionette.Renderer service to take the object passed into the EntityService object and append it to the header of the EntityLayoutView. This gets called onDomRefresh.
