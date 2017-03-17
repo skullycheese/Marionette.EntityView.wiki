@@ -45,8 +45,6 @@ If you plan on using the ImageFieldPicker you will want to include Filemanager i
 
 ```
     <script type="text/javascript">
-        // File Picker modification for FCK Editor v2.0 - www.fckeditor.net
-        // by: Pete Forde <pete@unspace.ca> @ Unspace Interactive
         var urlobj = null;
         function BrowseServer(obj) {
             urlobj = obj;
