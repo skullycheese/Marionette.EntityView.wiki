@@ -44,8 +44,8 @@ This is used for deferring an operation from user input.
 Parameters: event  
 This method is in place to handle the event when someone wants to edit an entity. It checks if routing is enabled and redirects the user accordingly.
 
-**createClick**
-Parameters: event
+**createClick**  
+Parameters: event  
 Either triggers the create event or changes the route if routing is enabled.
 
 **getAllClick**  
