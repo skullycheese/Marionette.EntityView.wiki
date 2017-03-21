@@ -4,6 +4,7 @@
 ## Base Views
 
 1. [EntityCollection](/ssinno28/Marionette.EntityView/wiki/EntityCollection)
+1. [HierarchicalEntityCollection](/ssinno28/Marionette.EntityView/wiki/HierarchicalEntityCollection)
 2. [EntityController](/ssinno28/Marionette.EntityView/wiki/EntityController)
 3. [EntityFormView](/ssinno28/Marionette.EntityView/wiki/EntityFormView)
 4. [EntityLayoutView](/ssinno28/Marionette.EntityView/wiki/EntityLayoutView)
