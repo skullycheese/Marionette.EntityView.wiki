@@ -49,7 +49,7 @@ Parameters: event
 Either triggers the create event or changes the route if routing is enabled.
 
 **getAllClick**  
-Parameters: event
+Parameters: event  
 Either triggers the get-all event or changes the route if routing is enabled.
 
 **renderHeader**  
