@@ -84,3 +84,5 @@ If you plan on using the ImageFieldPicker you will want to include Filemanager i
         }
     </script>
 ```
+
+If you want to show the file manager outside of the image field picker, simply create button or link with the id #file-manager.
