@@ -21,31 +21,7 @@ You can pass in success, error, or info as the message type and an array of mess
 
 ## Input Rendering
 
-Input rendering is one of the pieces of this framework that is pretty hands off (unless you decide to build your own input field). There is a view for each input type and the rendering of them is done in the EntityFormView. There are a set of methods set up to make this task easier:
-
-**getDropDownForRegion**  
-Parameters: collection, region, dataField, conditions  
-
-**getMultiSelectForRegion**  
-Parameters: collection, region, dataField, conditions
-
-**getRadioBtnsForRegion**  
-Parameters: collection, region, dataField  
-
-**getAutoCompleteForRegion**  
-Parameters:collection, region, dataField
-
-**getTextAreaForRegion**  
-Parameters: model, region, dataField
-
-**getCheckboxForRegion**  
-Parameters: model, region, dataField
-
-**getImagePickerForRegion**  
-Parameters: model, region, dataField  
-
-**getDateTimePickerForRegion**  
-Parameters: model, region, dataField, dateType
+Input rendering is one of the pieces of this framework that is pretty hands off (unless you decide to build your own input field). There is a view for each input type and the rendering of them is done using the FieldsMixin. 
 
 ## Methods  
 
