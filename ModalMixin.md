@@ -24,7 +24,7 @@ You would want to call this method on the onRender method of your view. You'll w
 ## Methods
 
 **title**
-Parameters: text
+Parameters: text  
 Specifies the title of the modal
 
 **message**  
