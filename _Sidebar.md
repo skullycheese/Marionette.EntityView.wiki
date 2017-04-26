@@ -14,3 +14,9 @@
 8. [EntityRouter](/ssinno28/Marionette.EntityView/wiki/EntityRouter)
 9. [EntityService](/ssinno28/Marionette.EntityView/wiki/EntityService)
 10. [Reusable Type Views](/ssinno28/Marionette.EntityView/wiki/Reusable-Type-Views)
+
+## Mixins
+1. [FieldsMixin](/ssinno28/Marionette.EntityView.wiki/FieldsMixin)
+1. [ModalMixin](/ssinno28/Marionette.EntityView.wiki/ModalMixin)
+
+## Reusable Types
