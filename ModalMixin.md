@@ -1,4 +1,4 @@
-The ModalMixin adds functionality for easily appending modals to your view and template by using a fluent syntax.It is currently mixed into the EntityListView, EntityLayoutView and EntityFormView.
+The ModalMixin adds functionality for easily appending modals to your view and template by using a fluent syntax. It is currently mixed into the EntityListView, EntityLayoutView and EntityFormView.
 
 Here is an example:
 
