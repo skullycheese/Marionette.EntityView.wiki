@@ -16,7 +16,7 @@
 10. [Reusable Type Views](/ssinno28/Marionette.EntityView/wiki/Reusable-Type-Views)
 
 ## Mixins
-1. [FieldsMixin](/ssinno28/Marionette.EntityView.wiki/FieldsMixin)
-1. [ModalMixin](/ssinno28/Marionette.EntityView.wiki/ModalMixin)
+1. [FieldsMixin](/ssinno28/Marionette.EntityView/wiki/FieldsMixin)
+1. [ModalMixin](/ssinno28/Marionette.EntityView/wiki/ModalMixin)
 
 ## Reusable Types
