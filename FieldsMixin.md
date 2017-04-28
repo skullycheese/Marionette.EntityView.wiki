@@ -16,4 +16,36 @@ First, we are setting the field name equal to the model property we want to trac
 
 ## Editor Types
 
+**wyswig**
+
+**dropdown**
+
+**autocomplete**
+
+**radioBtns**
+
+**textArea**
+
+**checkbox**
+
+**imagePicker**
+
+**dateTimePicker**
+
+**timePicker**
+
+**datePicker**
+
+**singleLine**
+
+**custom**
+
+**checkboxes**
+
+**service**
+
+**document**
+
+**multiSelect**
+
 ## Validations
