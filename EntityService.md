@@ -56,6 +56,14 @@ This is the name of the model property you want to filter on for the text search
 Type `Boolean`  
 If this is passed in, the entity service assumes that the model has an int property called "placement" and will make the list sortable with no paging. Every time an item is dragged, the placement property is updated for each model.
 
+**embedded**  
+Type `Boolean`  
+Set this flag to true if this service will be embedded into another EntityView. 
+
+**formRegion**  
+Type `Marionette.Region`  
+You can set a region you would like your form to be rendered in if it is not the same as the service region. **This should only be used if routing is set to true**.
+
 ## Methods
 
 The beauty of backbone is that you can easily extend type definitions and override methods to suit your needs. In the EntityService there are a number of methods that are meant to be overridden to give the developer flexibility in dealing with the behavior of the app. Here are the ones to make note of:
