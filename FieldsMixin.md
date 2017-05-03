@@ -16,36 +16,91 @@ First, we are setting the field name equal to the model property we want to trac
 
 ## Editor Types
 
-**wyswig**
+**wyswig**  
+Parameters: N/A  
+The wyswig option will use CKEditor to capture the field value.
 
-**dropdown**
+**dropdown**  
+Parameters: collection, conditionals  
+The dropdown will take an EntityCollection and render a dropdown. You can pass conditionals in an array in order to filter the items.
 
-**autocomplete**
+**autocomplete**  
+Parameters: collection  
+The autocomplete takes an EntityCollection and will render a bootstrap dropdown element that will filter the items based on the text entered.
 
-**radioBtns**
+**radioBtns**  
+Parameters: collection  
+Renders all of the items in the collection passed in as radio buttons. 
 
-**textArea**
+**textArea**  
+Parameters: N/A  
 
-**checkbox**
+**checkbox**  
+Parameters: N/A
 
-**imagePicker**
+**imagePicker**  
+Parameters: N/A
 
-**dateTimePicker**
+**dateTimePicker**    
+Parameters: dateFormat
 
-**timePicker**
+**timePicker**  
+Parameters: dateFormat
 
-**datePicker**
+**datePicker**  
+Parameters: dateFormat
 
-**singleLine**
+**singleLine**  
+Parameters: N/A
 
-**custom**
+**custom**  
+Parameters: view  
+For the custom field you can pass in a custom View and the dataField and value will be passed into the constructor of that view.
 
-**checkboxes**
+**checkboxes**  
+Parameters: collection, conditionals  
 
-**service**
+**service**  
+Parameters: serviceType, serviceOptions  
+A service is another EntityView that can be nested within the current form view. Here is an example:
 
-**document**
+```
+     this.field('stateIds')
+                .fieldset('state-ids', 'States')
+                .service(StateService, {
+                    countryId: this.model.get('id'),
+                    embedded: true,
+                    formRegion: App.mainRegion
+                });
+```
 
-**multiSelect**
+For more information on how the services work please reference [EntityService](https://github.com/ssinno28/Marionette.EntityView/wiki/EntityService).
+
+**document**  
+Parameters: channel, type, id  
+A document get serialized into a JSON string before being sent to the server. You'll want to pass in a channel along with the type of entity and the id. By doing this you can set up a reply for fields for a document of any particular type of entity. For Example: 
+
+```
+ this.field('document')
+                .fieldset('page-content', 'Page Content')
+                .document(Backbone.Radio.channel('fasttrack'), 'page', this.model.get('id'));
+```
+
+And you can setup fields to be captured for the document by doing this: 
+
+```
+ channel.reply('document:page:cj1o0oa9e0001003njcatvwyz', function (docField) {
+        docField('body')
+            .label('Body Content')
+            .required('The body content is required!!')
+            .wyswig();
+    });
+```
+
+A function called docField gets passed to the reply and you can use that to set up fields the same way that you would using the EntityFormView.
+
+**multiSelect**  
+Parameters: collection, conditions, displayField  
+For the multiSelect you have to pass in the collection of the type being selected along with any conditions and a displayField. The displayField is just for the value that you see when selecting an item.
 
 ## Validations
