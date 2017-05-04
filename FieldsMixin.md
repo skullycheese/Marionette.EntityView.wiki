@@ -14,7 +14,7 @@ Whats happening here?
 
 First, we are setting the field name equal to the model property we want to track. Then adding a label and specifying which fieldset we would like to attach the field to. Next, we are adding some validation by saying the field is required and then passing in a message as the first parameter. Lastly, we tell it what editor type we want to use.
 
-## Initial Methods
+## Setup Methods
 
 These methods are used before setting up the field validations and editor. 
 
@@ -124,3 +124,21 @@ Parameters: collection, conditions, displayField
 For the multiSelect you have to pass in the collection of the type being selected along with any conditions and a displayField. The displayField is just for the value that you see when selecting an item.
 
 ## Validations
+
+**min**
+
+**required**
+
+**max**
+
+**numeric**
+
+**alpha**
+
+**alphanum**
+
+**email**
+
+**boolean**
+
+**rule**
