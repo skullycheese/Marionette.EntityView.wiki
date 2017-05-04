@@ -14,6 +14,26 @@ Whats happening here?
 
 First, we are setting the field name equal to the model property we want to track. Then adding a label and specifying which fieldset we would like to attach the field to. Next, we are adding some validation by saying the field is required and then passing in a message as the first parameter. Lastly, we tell it what editor type we want to use.
 
+## Initial Methods
+
+These methods are used before setting up the field validations and editor. 
+
+**label**  
+Parameters: label  
+This is required when setting up a field, you'll have to pass in the label text you want.
+
+**template**  
+Parameters: template  
+If you would like to override the template you can chain this method in and pass in an underscore template.
+
+**fieldset**  
+Parameters: fieldsetId, text  
+The text parameter is optional, whereas the fieldsetId is always required. The fieldset Id is literally the id of the html element you want to render this field in. If the fieldset doesn't already exist, it will be rendered.
+
+**el**  
+Parameters: $el  
+An alternative to using fieldset is using the el method. You can pass in a jquery element and your field will be appended to that element.
+
 ## Editor Types
 
 **wyswig**  
