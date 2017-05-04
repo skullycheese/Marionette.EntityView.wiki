@@ -21,7 +21,7 @@ You can pass in success, error, or info as the message type and an array of mess
 
 ## Input Rendering
 
-Input rendering is one of the pieces of this framework that is pretty hands off (unless you decide to build your own input field). There is a view for each input type and the rendering of them is done using the FieldsMixin. 
+Input rendering is one of the pieces of this framework that is pretty hands off (unless you decide to build your own input field). There is a view for each input type and the rendering of them is done using the [FieldsMixin](https://github.com/ssinno28/Marionette.EntityView/wiki/FieldsMixin). 
 
 ## Methods  
 
