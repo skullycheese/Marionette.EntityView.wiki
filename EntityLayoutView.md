@@ -22,22 +22,6 @@ allowableOperations is an array with the names of the operations the user is all
 **route**  
 The route used by the service and controller
 
-**_timeoutUtil**  
-This is used for deferring an operation from user input.  
-```
- var $target = $(e.target),
-                name = $target.val();
-
-            this._timeoutUtil.suspendOperation(400, _.bind(function () {
-                if (name.length === 0) {
-                    this.getChannel().trigger('getAll', 1);
-                    return;
-                }
-
-                this.getChannel().trigger('textSearch', name, 'name');
-            }, this));
-```
-
 ## Methods
 
 **editClick**  
