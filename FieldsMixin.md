@@ -109,7 +109,7 @@ A document get serialized into a JSON string before being sent to the server. Yo
 And you can setup fields to be captured for the document by doing this: 
 
 ```
- channel.reply('document:page:cj1o0oa9e0001003njcatvwyz', function (docField) {
+ channel.reply('document:page', function (docField) {
         docField('body')
             .label('Body Content')
             .required('The body content is required!!')
