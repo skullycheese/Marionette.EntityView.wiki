@@ -61,7 +61,5 @@ This method gets triggered form the backbone radio channel on the onDomRefresh e
 
 1. showCreate `bool`
 2. allowDeleteAll `bool`
-3. allowPublishAll `bool`
-4. allowAddAll `bool`
 5. route `String`
 6. btnClass `String`
