@@ -117,6 +117,17 @@ And you can setup fields to be captured for the document by doing this:
     });
 ```
 
+You can also specify if you want a particular field to be used across all documents of a specific type without including the id:
+
+```
+ channel.reply('document:page:cj1o0oa9e0001003njcatvwyz', function (docField) {
+        docField('body')
+            .label('Body Content')
+            .required('The body content is required!!')
+            .wyswig();
+    });
+```
+
 A function called docField gets passed to the reply and you can use that to set up fields the same way that you would using the EntityFormView.
 
 **multiSelect**  
