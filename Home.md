@@ -36,7 +36,7 @@ If need to set an absolute URL for CORS requests across the app, setting the API
 Setting this to true will disable logging and turn on Backbone.Radio debugging.
 
 **FILE_BROWSER_URL**  
-The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/simogeo/Filemanager)).
+The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/servocoder/RichFilemanager)).
 
 
 ## Additional Setup
@@ -45,13 +45,14 @@ If you plan on using the ImageFieldPicker you will want to include Filemanager i
 
 ```
     <script type="text/javascript">
-        var urlobj = null;
+             var urlobj = null,
+            oWindow = null;
         function BrowseServer(obj) {
             urlobj = obj;
             OpenServerBrowser(
-                    '{Your File Manager Index File Path Here!!!!}',
-                    screen.width * 0.7,
-                    screen.height * 0.7);
+                '/wwwroot/lib/rich-filemanager/index.html',
+                screen.width * 0.7,
+                screen.height * 0.7);
         }
         function OpenServerBrowser(url, width, height) {
             var iLeft = (screen.width - width) / 2;
@@ -61,7 +62,7 @@ If you plan on using the ImageFieldPicker you will want to include Filemanager i
             sOptions += ",height=" + height;
             sOptions += ",left=" + iLeft;
             sOptions += ",top=" + iTop;
-            var oWindow = window.open(url, "BrowseWindow", sOptions);
+            oWindow = window.open(url, "BrowseWindow", sOptions);
         }
         function FindByAttributeValue(attribute, value) {
             var All = document.getElementsByTagName('*');
@@ -73,11 +74,15 @@ If you plan on using the ImageFieldPicker you will want to include Filemanager i
         }
         function SetUrl(url, width, height, alt) {
             var el = FindByAttributeValue('data-field', urlobj);
+            if (el === undefined) {
+                el = FindByAttributeValue('data-property', urlobj);
+            }
             var imgEl = document.getElementById('uploadedImage' + urlobj);
-            if(url !== '' && url !== null && url !== undefined){
+            if (url !== '' && url !== null && url !== undefined) {
                 imgEl.setAttribute('src', url);
                 imgEl.parentElement.setAttribute('style', '');
-            } else{
+                el.value = url;
+            } else {
                 imgEl.parentElement.setAttribute('style', 'display:none;');
             }
             oWindow = null;
