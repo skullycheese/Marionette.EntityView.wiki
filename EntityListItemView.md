@@ -19,16 +19,6 @@ This is where your fields will be rendered for the fieldsTemplate.
 **_channel**  
 This is the Backbone.Radio channel used for the current service
 
-## Methods
-
-**appendAction**  
-Parameters: action, icon  
-This will append a link in the dropdown menu for that particular list item and format the link as follows:
-
-```
-#' + this.route + '/' + action + '/' + this.model.get('id') + '/
-```
-
 ## TemplateContext
 
 1. allowEdit `bool`
