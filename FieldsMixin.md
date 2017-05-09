@@ -14,6 +14,8 @@ Whats happening here?
 
 First, we are setting the field name equal to the model property we want to track. Then adding a label and specifying which fieldset we would like to attach the field to. Next, we are adding some validation by saying the field is required and then passing in a message as the first parameter. Lastly, we tell it what editor type we want to use.
 
+**There is no need to setup the html for this element, it will automatically be generated. If you want to have a custom template for this field you'll want to pass an underscore template through to the .template() function.**
+
 ## Setup Methods
 
 These methods are used before setting up the field validations and editor. 
