@@ -138,20 +138,29 @@ For the multiSelect you have to pass in the collection of the type being selecte
 
 ## Validations
 
-**min**
+**min**  
+Parameters: message, min
 
-**required**
+**required**  
+Parameters: message
 
-**max**
+**max**  
+Parameters: message, max
 
-**numeric**
+**numeric**  
+Parameters: message
 
-**alpha**
+**alpha**  
+Parameters: message
 
-**alphanum**
+**alphanum**  
+Parameters: message
 
-**email**
+**email**  
+Parameters: message
 
-**boolean**
+**boolean**  
+Parameters: message
 
-**rule**
+**rule**  
+Parameters: name, message, func
