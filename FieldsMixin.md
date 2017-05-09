@@ -163,4 +163,5 @@ Parameters: message
 Parameters: message
 
 **rule**  
-Parameters: name, message, func
+Parameters: name, message, func  
+In order to define a custom rule you would call the rule() method and pass in a name, along with a message and a function that returns true or false.
