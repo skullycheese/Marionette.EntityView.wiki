@@ -45,7 +45,18 @@ One other thing you may have noticed is the conditions array. This is used to se
 * except
   * If you want to get all of the models that do not have a value in an array
 * textsearch
-  * This is used for full text search that is done on the server with a tool like lucene or solr. Lunr is a library that is used on the front end to filter based on the search.
+  * This is used for full text search that is done on the server with a tool like lucene or solr. Lunr is a library that is used on the front end to filter based on the search. You'll want to add the fields you want to index for each model on your collection like so:  
+
+```
+    var BlogEntryCollection = Backbone.PagedCollection.extend({
+        model: BlogEntryModel,
+        url: '/resource',
+        indexFields: [
+            {name: 'name'},
+            {name: 'body'}
+        ]
+    });
+```
 
 ## Methods
 
