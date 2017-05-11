@@ -48,7 +48,7 @@ One other thing you may have noticed is the conditions array. This is used to se
   * This is used for full text search that is done on the server with a tool like lucene or solr. Lunr is a library that is used on the front end to filter based on the search. You'll want to add the fields you want to index for each model on your collection like so:  
 
 ```
-    var BlogEntryCollection = Backbone.PagedCollection.extend({
+    var BlogEntryCollection = Backbone.EntityCollection.extend({
         model: BlogEntryModel,
         url: '/resource',
         indexFields: [
