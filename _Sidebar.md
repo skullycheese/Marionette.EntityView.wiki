@@ -21,3 +21,5 @@
 
 ## Reusable Types
 1. [ReusableTypeLayoutView](https://github.com/ssinno28/Marionette.EntityView/wiki/ReusableTypeLayoutView)
+1. [ReusableTypeView](https://github.com/ssinno28/Marionette.EntityView/wiki/ReusableTypeView)
+1. 
