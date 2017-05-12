@@ -20,3 +20,4 @@
 1. [ModalMixin](/ssinno28/Marionette.EntityView/wiki/ModalMixin)
 
 ## Reusable Types
+1. [ReusableTypeLayoutView](https://github.com/ssinno28/Marionette.EntityView/wiki/ReusableTypeLayoutView)
