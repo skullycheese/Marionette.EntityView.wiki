@@ -64,6 +64,14 @@ Set this flag to true if this service will be embedded into another EntityView.
 Type `Marionette.Region`  
 You can set a region you would like your form to be rendered in if it is not the same as the service region. **This should only be used if routing is set to true**.
 
+**pageSize**  
+Type `Integer`  
+This is how many entities are displayed when listing the results.
+
+**pageSizes**  
+Type `Array`  
+An array of the different page sizes you would like the user to choose between.
+
 ## Methods
 
 The beauty of backbone is that you can easily extend type definitions and override methods to suit your needs. In the EntityService there are a number of methods that are meant to be overridden to give the developer flexibility in dealing with the behavior of the app. Here are the ones to make note of:
