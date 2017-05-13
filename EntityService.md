@@ -32,7 +32,7 @@ This is a type definition that extends EntityListView and will override the coll
 Type `EntityFormView`  
 This is a type definition that extends EntityFormView and will override the view used to generated the form for this service. It is mandatory that you create your own form view for each entity type and pass it into the service.
 
-**model**
+**model**  
 Type `EntityModel`  
 This is the type definition that extends EntityModel and will be used as the backbone model for this service.
 
@@ -48,27 +48,27 @@ This is the title that is shown at the top of the EntityLayoutView
 Type `Marionette.Region`  
 This is the region the service will use to show the EntityLayoutView 
 
-**filterField**  
+**filterField**  optional  
 Type `String`  
 This is the name of the model property you want to filter on for the text search in the EntityLayoutView.
 
-**sortable**  
+**sortable** optional  
 Type `Boolean`  
 If this is passed in, the entity service assumes that the model has an int property called "placement" and will make the list sortable with no paging. Every time an item is dragged, the placement property is updated for each model.
 
-**embedded**  
+**embedded** optional    
 Type `Boolean`  
 Set this flag to true if this service will be embedded into another EntityView. 
 
-**formRegion**  
+**formRegion** optional    
 Type `Marionette.Region`  
 You can set a region you would like your form to be rendered in if it is not the same as the service region. **This should only be used if routing is set to true**.
 
-**pageSize**  
+**pageSize** optional    
 Type `Integer`  
 This is how many entities are displayed when listing the results.
 
-**pageSizes**  
+**pageSizes** optional    
 Type `Array`  
 An array of the different page sizes you would like the user to choose between.
 
