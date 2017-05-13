@@ -165,3 +165,15 @@ Parameters: message
 **rule**  
 Parameters: name, message, func  
 In order to define a custom rule you would call the rule() method and pass in a name, along with a message and a function that returns true or false.
+
+```
+          this.field('age')
+	      .label('Your Age')
+	      .fieldset('user-settings')
+	      .required('Your Age is required!!')
+              .numeric('This field should be a number!')
+	      .min('There is a minimum age of 23 required!', 23)
+	      .rule('testRule', 'The age cannot be greater than 50!', function(val){return val <= 50;})
+              .singleLine();
+```
+As long as the function evaluates to true, there will be no error thrown.
