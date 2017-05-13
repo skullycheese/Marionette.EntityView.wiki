@@ -33,7 +33,7 @@ I've set these up as config options to be read from a hidden input on the page s
 If need to set an absolute URL for CORS requests across the app, setting the API_URL property on the App object will automatically prefix all of your URLs with it.
 
 **DEBUG_MODE**  
-Setting this to true will disable logging and turn on Backbone.Radio debugging.
+Setting this to true will enable logging and turn on Backbone.Radio debugging.
 
 **FILE_BROWSER_URL**  
 The FILE_BROWSER_URL property is used for wiring up the filemanager.js plugin (see [here](https://github.com/servocoder/RichFilemanager)).
