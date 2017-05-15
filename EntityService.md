@@ -58,7 +58,7 @@ If this is passed in, the entity service assumes that the model has an int prope
 
 **embedded** optional    
 Type `Boolean`  
-Set this flag to true if this service will be embedded into another EntityView. 
+Set this flag to true if this service will be embedded into another EntityView. If you are using the .field() method in the EntityFormView then embedded will automatically be marked true for you. 
 
 **formRegion** optional    
 Type `Marionette.Region`  
