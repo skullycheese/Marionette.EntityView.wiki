@@ -44,6 +44,8 @@ Current methods that you can call are:
   * Sets a reference to the callback method to be used when the action is clicked
 * withModal
   * You should pass in the name of a modal that is used to prompt the user before executing the action:
+* add
+  * This simply adds the button, you can pass in true if you want the action rendering to ignore the allowableOperations and always render the button.
 
 ```
    this.action('delete', true)
