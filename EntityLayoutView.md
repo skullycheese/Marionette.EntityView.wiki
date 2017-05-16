@@ -28,7 +28,7 @@ The route used by the service and controller
 ## Methods
 
 **action**  
-Parameters: name, isMultiAction (optional)
+Parameters: name, isMultiAction (optional)  
 The action method uses a fluent syntax to allow the developer append actions to the top of the EntityLayoutView. Here are the default actions set for the EntityLayoutView:
 
 ```
