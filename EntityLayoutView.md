@@ -8,6 +8,9 @@ The entityRegion is used for the EntityListView and EntityFormView to be rendere
 **pagerRegion**  
 The pagerRegion is in place for the PagerBehavior.
 
+**pageSizeRegion**  
+The pageSizeRegion has a drop down with the list of page sizes that a user can choose for the entity view.
+
 ## Behaviors
 
 There is only one behavior set for the EntityLayoutView and that is the PagerBehavior. If you would like to know more about how it works you can take a look at it [here](https://github.com/ssinno28/Marionette.EntityView/blob/master/behaviors/pager/PagerBehavior.js).
@@ -24,9 +27,54 @@ The route used by the service and controller
 
 ## Methods
 
-**editClick**  
-Parameters: event  
-This method is in place to handle the event when someone wants to edit an entity. It checks if routing is enabled and redirects the user accordingly.
+**action**  
+Parameters: name, isMultiAction (optional)
+The action method uses a fluent syntax to allow the developer append actions to the top of the EntityLayoutView. Here are the default actions set for the EntityLayoutView:
+
+```
+        this.action('getAll')
+             .text('All')
+             .className('btn-default')
+             .callBack(this.getAllClick)
+             .add(true);
+
+            this.action('create', false)
+                .text('Create')
+                .className('btn-primary')
+                .callBack(this.createClick)
+                .add();
+
+            this.action('deleteAll', true)
+                .text('Delete All')
+                .className('btn-danger')
+                .withModal('deleteAllModal')
+                .add();
+```
+
+Current methods that you can call are:
+
+* text
+  * Sets the text of the link
+* className
+  * Sets the css class for the link
+* template
+  * Passes in a custom underscore template to be used instead of the default
+* callBack
+  * Sets a reference to the callback method to be used when the action is clicked
+* withModal
+  * You should pass in the name of a modal that is used to prompt the user before executing the action:
+* add
+  * This simply adds the button, you can pass in true if you want the action rendering to ignore the allowableOperations and always render the button.
+
+```
+          this.action('deleteAll', true)
+                .text('Delete All')
+                .className('btn-danger')
+                .withModal('deleteAllModal')
+                .add();
+```
+
+In the scenario that you prompt the user with a modal, you will want to set up a modal and action the same way you do using the [ModalMixin](https://github.com/ssinno28/Marionette.EntityView/wiki/ModalMixin).
 
 **createClick**  
 Parameters: event  
@@ -40,13 +88,17 @@ Either triggers the get-all event or changes the route if routing is enabled.
 Parameters: N/A  
 The renderHeader method uses the Marionette.Renderer service to take the object passed into the EntityService object and append it to the header of the EntityLayoutView. This gets called onDomRefresh.
 
+**renderActions**  
+Parameters: N/A  
+This will render all of the default actions for the EntityLayoutView.
+
+**renderModals**  
+Parameters: N/A  
+This will render all of the default modals for the EntityLayoutView.
+
 **filterByName**  
 Parameters: event  
 The filterByName method is triggered by an event when a user starts to type in the name input text box towards the top.
-
-**showListView**  
-Parameters: N/A  
-This will render the list view in the entityRegion for this EntityLayoutView. Override this if you are looking for any specific functionality when rendering the list view.
 
 **showMultiActions**  
 Parameters: event  
@@ -56,10 +108,7 @@ The showMultiActions method gets triggered whenever a box is checked for a list 
 Parameters: N/A  
 This method gets triggered form the backbone radio channel on the onDomRefresh event of the EntityFormView. 
 
-
 ## Template Context
 
-1. showCreate `bool`
-2. allowDeleteAll `bool`
-5. route `String`
-6. btnClass `String`
+1. route `String`
+1. btnClass `String`
