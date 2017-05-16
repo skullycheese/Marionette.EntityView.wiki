@@ -3,7 +3,7 @@ The EntityListView is what you want to extend when creating your listing. It is 
 ## Behaviors
 
 **SortableListBehavior**  
-This behavior is activated conditionally based on whether or not the user passes in the embedded option as true to the EntityService. This allows the user to drag and drop items to sort them based on a model property placement on the current model.
+This behavior is activated conditionally based on whether or not the user passes in the embedded option as true to the EntityService. This allows the user to drag and drop items to sort them based on a model property called placement on the current model.
 
 ## Methods
 
