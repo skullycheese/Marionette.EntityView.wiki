@@ -13,7 +13,7 @@ The pageSizeRegion has a drop down with the list of page sizes that a user can c
 
 ## Behaviors
 
-There is only one behavior set for the EntityLayoutView and that is the PagerBehavior. If you would like to know more about how it works you can take a look at it [here](https://github.com/ssinno28/Marionette.EntityView/blob/master/behaviors/pager/PagerBehavior.js).
+There is only one behavior set for the EntityLayoutView and that is the PagerBehavior. If you would like to know more about how it works you can take a look at it [here](https://github.com/ssinno28/Marionette.EntityView/blob/master/behaviors/PagerBehavior.js).
 
 ## Properties  
 **_channel**  
