@@ -97,7 +97,7 @@ Parameters: N/A
 This will render all of the default modals for the EntityLayoutView.
 
 **renderFilters**  
-Parameters: N/A
+Parameters: N/A  
 The renderFilters method renders a view that extends the FiltersFormView, here is an example from the EntityLayoutView:
 
 ```
