@@ -11,6 +11,9 @@ The pagerRegion is in place for the PagerBehavior.
 **pageSizeRegion**  
 The pageSizeRegion has a drop down with the list of page sizes that a user can choose for the entity view.
 
+**filterRegion**  
+The filterRegion is where the filters for the current EntityLayoutView is rendered.
+
 ## Behaviors
 
 There is only one behavior set for the EntityLayoutView and that is the PagerBehavior. If you would like to know more about how it works you can take a look at it [here](https://github.com/ssinno28/Marionette.EntityView/blob/master/behaviors/PagerBehavior.js).
