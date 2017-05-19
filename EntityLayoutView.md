@@ -96,9 +96,41 @@ This will render all of the default actions for the EntityLayoutView.
 Parameters: N/A  
 This will render all of the default modals for the EntityLayoutView.
 
-**filterByName**  
-Parameters: event  
-The filterByName method is triggered by an event when a user starts to type in the name input text box towards the top.
+**renderFilters**  
+Parameters: N/A
+The renderFilters method renders a view that extends the FiltersFormView, here is an example from the EntityLayoutView:
+
+```
+            var FiltersView = FilterFormView.extend({
+                events: {
+                    'keyup .name': 'filterByName'
+                },
+                onRender: function () {
+                    this.field('name')
+                        .label('Filter By Name', true)
+                        .singleLine('Filter By Name');
+                },
+                filterByName: function (e) {
+                    var $target = $(e.target),
+                        name = $target.val(),
+                        channel = this.getOption('channel');
+
+                    _.debounce(_.bind(function () {
+                        if (name.length === 0) {
+                            channel.trigger('getAll', 1);
+                            return;
+                        }
+
+                        channel.trigger('textSearch', name, 'name');
+                    }, this), 400)();
+                }
+            });
+
+            this.showChildView('filterRegion', new FiltersView({channel: this._channel}));
+```
+
+You'll want to utilize this in a similar manner as the EntityFormView, except this is much more stripped down and only meant to capture values for filtering entities. In this case I just created an event and triggered a function to filter by name, but if you want to add validation and automatically capture all of the filter field values you'll want to trigger a method called `beforeFormSubmit`. From there you can can set up the onSubmitFail and onSubmit methods which will get called based on whether the values passed validation or not. Take a look at 
+[EntityFormView](https://github.com/ssinno28/Marionette.EntityView/blob/master/views/EntityFormView.js) to see how this is done.
 
 **showMultiActions**  
 Parameters: event  
