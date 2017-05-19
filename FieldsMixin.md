@@ -21,8 +21,8 @@ First, we are setting the field name equal to the model property we want to trac
 These methods are used before setting up the field validations and editor. 
 
 **label**  
-Parameters: label  
-This is required when setting up a field, you'll have to pass in the label text you want.
+Parameters: label, srOnly
+This is required when setting up a field, you'll have to pass in the label text you want. Setting srOnly to true will apply the sr-only class. 
 
 **template**  
 Parameters: template  
@@ -73,7 +73,7 @@ Parameters: dateFormat
 Parameters: dateFormat
 
 **singleLine**  
-Parameters: N/A
+Parameters: placeholderTxt
 
 **custom**  
 Parameters: view  
