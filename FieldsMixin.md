@@ -42,6 +42,10 @@ An alternative to using fieldset is using the el method. You can pass in a jquer
 Parameters: N/A  
 The wyswig option will use CKEditor to capture the field value.
 
+**markdown**  
+Parameters: mdeOptions  
+Creates a markdown editor for you using the [SimpleMDE](https://github.com/sparksuite/simplemde-markdown-editor) editor. You can pass in the options for this editor as the first parameter.
+
 **dropdown**  
 Parameters: collection, conditionals  
 The dropdown will take an EntityCollection and render a dropdown. You can pass conditionals in an array in order to filter the items.
