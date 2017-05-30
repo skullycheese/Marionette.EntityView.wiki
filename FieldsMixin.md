@@ -47,8 +47,8 @@ Parameters: mdeOptions
 Creates a markdown editor for you using the [SimpleMDE](https://github.com/sparksuite/simplemde-markdown-editor) editor. You can pass in the options for this editor as the first parameter.
 
 **dropdown**  
-Parameters: collection, conditionals  
-The dropdown will take an EntityCollection and render a dropdown. You can pass conditionals in an array in order to filter the items.
+Parameters: collection
+The dropdown will take an EntityCollection or regular Backbone.Collection and render a dropdown. Each model will have to be an id for the value and a name for the display text.
 
 **autocomplete**  
 Parameters: collection  
@@ -84,7 +84,7 @@ Parameters: view
 For the custom field you can pass in a custom View and the dataField and value will be passed into the constructor of that view.
 
 **checkboxes**  
-Parameters: collection, conditionals  
+Parameters: collection
 
 **service**  
 Parameters: serviceType, serviceOptions  
