@@ -1,5 +1,3 @@
-**Please note that for v2 most of the current ReusableTypes will be migrated to use the components available in this [repo](https://github.com/objectivehtml/Marionette-Toolbox).**
-
 There are three view definitions set up for form fields. 
 
 First is the ReusableTypeLayoutView is used for any input type that isn't a checkbox or radio button. It is pretty straightforward, just sets up a channel for this form field and passes the dataField to the template. 
