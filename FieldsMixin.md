@@ -50,6 +50,10 @@ Creates a markdown editor for you using the [SimpleMDE](https://github.com/spark
 Parameters: collection
 The dropdown will take an EntityCollection or regular Backbone.Collection and render a dropdown. Each model will have to be an id for the value and a name for the display text.
 
+**tagsinput**  
+Parameters: collection
+The dropdown will take an EntityCollection and render the [bootstrap tags input plugin](https://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/). Each model will have to be an id for the value and a name for the display text.
+
 **autocomplete**  
 Parameters: collection  
 The autocomplete takes an EntityCollection and will render a bootstrap dropdown element that will filter the items based on the text entered.
