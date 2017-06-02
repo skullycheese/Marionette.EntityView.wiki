@@ -51,8 +51,8 @@ Parameters: collection
 The dropdown will take an EntityCollection or regular Backbone.Collection and render a dropdown. Each model will have to be an id for the value and a name for the display text.
 
 **tagsinput**  
-Parameters: collection
-The dropdown will take an EntityCollection and render the [bootstrap tags input plugin](https://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/). Each model will have to be an id for the value and a name for the display text.
+Parameters: collection  
+The tagsinput field type will take an EntityCollection and render the [bootstrap tags input plugin](https://bootstrap-tagsinput.github.io/bootstrap-tagsinput/examples/). Each model will have to be an id for the value and a name for the display text.
 
 **autocomplete**  
 Parameters: collection  
