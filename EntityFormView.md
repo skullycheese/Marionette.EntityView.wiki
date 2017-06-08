@@ -1,4 +1,4 @@
-The EntityFormView is based on another great open source Marionette plugin called [Marionette.FormView](https://github.com/viverae/marionette.formview). The main purpose of the EntityFormView is to expose a way to easily bind to field inputs as well as expose methods for using things like radio buttons, dropdowns, autocomplete ect..
+The main purpose of the EntityFormView is to set up call backs for different form events to allow the developer to easily modify the model before and after submission. 
 
 ## Properties
 
