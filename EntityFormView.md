@@ -53,6 +53,25 @@ This will get the backbone.radio channel for the current form view.
 Parameters: N/A  
 If the user wants to reset all changes made to the current entity you can call reset form (which simply rerenders the form).
 
+**renderHeader**  
+Parameters: N/A  
+Use this method to render the header and append it to ` this.ui.$header`. 
+
+**getMessages**  
+Parameters: N/A  
+The `getMessages` method is used to allow you to override the default create and save messages. Here is what the base method looks like: 
+
+```
+    getMessages: function () {
+            return {
+                created: 'Item successfully created!',
+                createdError: 'Could not create item!',
+                updated: 'Item successfully saved!',
+                updatedError: 'Could not save item!'
+            };
+        }
+```
+
 ## Template Context
 
 1. btnClass `String`
