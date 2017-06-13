@@ -87,6 +87,10 @@ As you can see we have a params variable which acts as the data object that is p
 
 You can also pass in undefined if you want no header rendered at all or not override it and get a header based on the title passed into the service.
 
+**getFormHeader**  
+Parameters: name  
+Override the getFormHeader method if you want to change the header for the form. The name is passed in, in case you want the name of the entity to be in the header. This method works in a similar fashion to `getHeader`.
+
 **getBtnClass**  
 This method is pretty self explanatory, there are button classes used for the forms rendered within an EntityLayoutView and you can override this method to change the classes used:
 
