@@ -155,7 +155,7 @@ In case the form is rendered on the front end of the site, you can set up a capt
                 function (val) {
                    return val.length > 0;
                 })
-          .captcha('6LcqMyUUAAAAAAznxNWCDqzkHFBCWOUlOCI_c8Ae');
+          .captcha('your-site-key');
 ```
 
 ## Validations
