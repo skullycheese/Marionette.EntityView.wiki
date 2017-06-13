@@ -144,6 +144,20 @@ A function called docField gets passed to the reply and you can use that to set 
 Parameters: collection, conditions, displayField  
 For the multiSelect you have to pass in the collection of the type being selected along with any conditions and a displayField. The displayField is just for the value that you see when selecting an item.
 
+**captcha**  
+Parameters: siteKey  
+In case the form is rendered on the front end of the site, you can set up a captcha field like so:
+
+```
+      this.field('grecaptcha')
+          .label('Captcha')
+          .rule('captchaInvalid', 'Your captcha is invalid!!',
+                function (val) {
+                   return val.length > 0;
+                })
+          .captcha('6LcqMyUUAAAAAAznxNWCDqzkHFBCWOUlOCI_c8Ae');
+```
+
 ## Validations
 
 **min**  
