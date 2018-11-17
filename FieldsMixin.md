@@ -81,7 +81,7 @@ Parameters: dateFormat
 Parameters: dateFormat
 
 **singleLine**  
-Parameters: placeholderTxt
+Parameters: placeholderTxt, disabled
 
 **custom**  
 Parameters: view  
