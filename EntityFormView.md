@@ -8,7 +8,7 @@ If the model is not a new one (using model.isNew()) then there is a copy of the 
 **_channel**  
 The channel is the same channel used by the EntityService.
 
-**fieldsets**
+**fieldsets**  
 An array of each fieldset in the form with the css id (id) and the display text (text).
 
 ## Behaviors
