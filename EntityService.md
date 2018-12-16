@@ -61,7 +61,7 @@ Type `Boolean`
 Set this flag to true if this service will be embedded into another EntityView. If you are using the .field() method in the EntityFormView then embedded will automatically be marked true for you. 
 
 **formRegion** optional    
-Type `Marionette.Region`  
+Type `Marionette.Region` or a function that returns `Marionette.Region`
 You can set a region you would like your form to be rendered in if it is not the same as the service region. **This should only be used if routing is set to true**.
 
 **pageSize** optional    
